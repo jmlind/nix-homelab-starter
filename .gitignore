@@ -1,0 +1,8 @@
+# Nix build outputs
+result
+result-*
+.direnv
+**/.nixos-test-history
+# Private keys
+key*
+*.age
